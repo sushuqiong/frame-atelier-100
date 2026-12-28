@@ -1,0 +1,12 @@
+{
+  "name": "frame-atelier-100",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A curated gallery of 100 avatar frames with a local-first fitting studio.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "check": "node --check app.js && node --check data.js && node --check server.mjs"
+  }
+}
