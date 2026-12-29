@@ -3,4 +3,4 @@
 本地方法参考：avatar-frame-studio、北疆纪念头像框及用户连续提出的完整方形、四边覆盖、真实图像、人物参考、光向、非对称、窄边、具体主题、无工程文字、低拼接感与恢复精彩装饰反馈。
 灰原哀参考图：用户提供；角色资料核对：https://www.ytv.co.jp/conan/character/haibara/
 初音未来官方介绍：https://www.crypton.co.jp/miku_eng ；Piapro 角色素材许可：https://piapro.net/license
-图像来源：逐款记录于「图片来源.csv」与「图片来源.json」。网络检索只用于定位，实际使用页面以记录的原图页为准。
+设计资料：逐款记录于「图片来源.csv」与「图片来源.json」，用于主题定位与命名核对；原创范围与权利边界见「ASSET-NOTICE.md」。

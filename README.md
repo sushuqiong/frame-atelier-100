@@ -15,11 +15,11 @@
 
 <p align="center">
   <a href="https://sushuqiong.github.io/frame-atelier-100/"><strong>打开在线画廊与试戴工作室 →</strong></a><br>
-  <a href="#中文说明">中文说明</a> · <a href="#english-overview">English</a> · <a href="图片来源.csv">素材来源</a> · <a href="ASSET-NOTICE.md">权利说明</a>
+  <a href="#中文说明">中文说明</a> · <a href="#english-overview">English</a> · <a href="图片来源.csv">逐款资料</a> · <a href="ASSET-NOTICE.md">权利说明</a>
 </p>
 
 > [!IMPORTANT]
-> 本仓库公开的是设计策展、文件与展示工具，**不代表所有第三方图片均已获得再发布或商业使用授权**。网站代码采用 MIT 许可；头像框及其内嵌图片不自动适用 MIT。逐款来源和授权核对状态见 [图片来源.csv](图片来源.csv)，公开传播、公众号配图或商用前请再次核对原图页许可。动漫与游戏主题为非官方创作，不暗示官方合作。
+> **框体设计、矢量装饰、网站代码与本地合成工具由作者原创**：视觉设计与文档采用 CC BY 4.0，网站代码采用 MIT。头像框内嵌主图的逐款资料与许可核对状态记录于 [图片来源.csv](图片来源.csv)，详见 [ASSET-NOTICE.md](ASSET-NOTICE.md)；本仓库不对这些内嵌图另行授权。动漫与游戏主题为非官方创作，不暗示官方合作。
 
 ## 中文说明
 
@@ -29,7 +29,7 @@
 - **本地试戴工作室**：上传或拖入头像，调整缩放、水平与垂直位置，导出 1024 × 1024 PNG。
 - **隐私优先**：所有合成都在浏览器内完成，不上传照片，不需要账号，没有云端存储。
 - **完整文件下载**：每款均提供 2048 × 2048 RGBA 透明 PNG 与可编辑 SVG。
-- **设计详情**：材质、构图、光线、图像来源和授权核对状态集中展示。
+- **设计详情**：材质、构图、光线与逐款资料记录集中展示。
 - **精致的响应式界面**：深空画廊、主题矩阵、键盘可操作弹窗、手机双列浏览与减少动态效果支持。
 
 ### 在线体验
@@ -88,9 +88,9 @@ frame-atelier-100/
 ├── 叠戴预览/                # 100 张 640×640 预览
 ├── 系列总览/                # 10 张主题矩阵
 ├── assets/                  # 项目封面、标志与透明网格
-├── 图片来源.csv / .json      # 逐款来源、作者、许可状态与改造方式
+├── 图片来源.csv / .json      # 逐款设计资料、来源页与改造方式记录
 ├── 名称校订表.csv            # 名称校订记录
-├── ASSET-NOTICE.md          # 素材权利边界
+├── ASSET-NOTICE.md          # 原创范围与权利边界
 └── .github/workflows/       # GitHub Pages 自动部署
 ```
 
@@ -104,9 +104,10 @@ frame-atelier-100/
 
 ### 许可与引用
 
-- **网站代码**：MIT，见 [LICENSE](LICENSE)。
-- **头像框和内嵌图像**：权利各异，不适用统一开放许可，见 [ASSET-NOTICE.md](ASSET-NOTICE.md) 与 [CREDITS.md](CREDITS.md)。
-- 091 使用用户提供的灰原哀参考图；其他图像来源逐款记录。来源页不等于授权证明。
+- **框体设计、矢量装饰与文档**：CC BY 4.0，转载请注明出处；见 [LICENSE](LICENSE)。
+- **网站代码与本地合成工具**：MIT，见 [LICENSE](LICENSE)。
+- **内嵌主图**：逐款资料与许可核对状态见 [图片来源.csv](图片来源.csv)、[ASSET-NOTICE.md](ASSET-NOTICE.md) 与 [CREDITS.md](CREDITS.md)；本仓库不对其另行授权。
+- 091 使用用户提供的灰原哀参考图；动漫与游戏主题名仅标明主题灵感，相关权利归原权利人，不暗示官方合作。
 
 ## English overview
 
@@ -120,7 +121,7 @@ frame-atelier-100/
 
 Run locally with `npm run dev -- --port 7100`, then open `http://localhost:7100/`.
 
-**Rights:** the website code is MIT-licensed. Third-party images embedded in the frames are not relicensed under MIT. Consult `图片来源.csv` and `ASSET-NOTICE.md`; a source link is not a licence grant. Fan-themed works are unofficial and imply no affiliation or endorsement.
+**Rights:** the frame designs, vector ornaments, documentation and local fitting studio are original work by the author: visual design and docs under CC BY 4.0, website code under MIT. Per-frame records for images embedded in the frames are kept in `图片来源.csv` and `ASSET-NOTICE.md`; this repository does not relicense those embedded images. Fan-themed works are unofficial and imply no affiliation or endorsement.
 
 ---
 

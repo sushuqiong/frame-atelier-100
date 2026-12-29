@@ -20,7 +20,14 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This licence covers the website source code only. Avatar frames, embedded
-third-party images, previews and collection overview images are not relicensed
-under this licence. See ASSET-NOTICE.md and 图片来源.csv for their source and
-rights information.
+Scope: the MIT license above applies to the website source code and the local
+fitting studio.
+
+The frame designs, vector ornaments, visual design and project documentation are
+original work by the author, licensed under Creative Commons Attribution 4.0
+International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Per-frame records for images embedded in the frames are kept in 图片来源.csv,
+图片来源.json and ASSET-NOTICE.md; this repository does not relicense those
+embedded images. Character and franchise names identify inspiration only and
+imply no official affiliation, license or endorsement.
