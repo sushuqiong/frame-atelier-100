@@ -19,7 +19,7 @@
 </p>
 
 > [!IMPORTANT]
-> **框体设计、矢量装饰、网站代码与本地合成工具由作者原创**：视觉设计与文档采用 CC BY 4.0，网站代码采用 MIT。头像框内嵌主图的逐款资料与许可核对状态记录于 [图片来源.csv](图片来源.csv)，详见 [ASSET-NOTICE.md](ASSET-NOTICE.md)；本仓库不对这些内嵌图另行授权。动漫与游戏主题为非官方创作，不暗示官方合作。
+> **100 款头像框、框体设计、矢量装饰与内嵌图片均由作者原创**，统一采用 CC BY 4.0；网站代码与本地合成工具采用 MIT。逐款记录中的链接仅为设计参考与命名核对资料，见 [图片来源.csv](图片来源.csv) 与 [ASSET-NOTICE.md](ASSET-NOTICE.md)。动漫与游戏主题为非官方创作，不暗示官方合作。
 
 ## 中文说明
 
@@ -88,7 +88,7 @@ frame-atelier-100/
 ├── 叠戴预览/                # 100 张 640×640 预览
 ├── 系列总览/                # 10 张主题矩阵
 ├── assets/                  # 项目封面、标志与透明网格
-├── 图片来源.csv / .json      # 逐款设计资料、来源页与改造方式记录
+├── 图片来源.csv / .json      # 逐款设计参考与命名核对记录
 ├── 名称校订表.csv            # 名称校订记录
 ├── ASSET-NOTICE.md          # 原创范围与权利边界
 └── .github/workflows/       # GitHub Pages 自动部署
@@ -106,7 +106,7 @@ frame-atelier-100/
 
 - **框体设计、矢量装饰与文档**：CC BY 4.0，转载请注明出处；见 [LICENSE](LICENSE)。
 - **网站代码与本地合成工具**：MIT，见 [LICENSE](LICENSE)。
-- **内嵌主图**：逐款资料与许可核对状态见 [图片来源.csv](图片来源.csv)、[ASSET-NOTICE.md](ASSET-NOTICE.md) 与 [CREDITS.md](CREDITS.md)；本仓库不对其另行授权。
+- **图片与美术作品**：作者原创，CC BY 4.0，转载请注明出处。逐款设计参考链接见 [图片来源.csv](图片来源.csv) 与 [CREDITS.md](CREDITS.md)。
 - 091 使用用户提供的灰原哀参考图；动漫与游戏主题名仅标明主题灵感，相关权利归原权利人，不暗示官方合作。
 
 ## English overview
@@ -121,7 +121,7 @@ frame-atelier-100/
 
 Run locally with `npm run dev -- --port 7100`, then open `http://localhost:7100/`.
 
-**Rights:** the frame designs, vector ornaments, documentation and local fitting studio are original work by the author: visual design and docs under CC BY 4.0, website code under MIT. Per-frame records for images embedded in the frames are kept in `图片来源.csv` and `ASSET-NOTICE.md`; this repository does not relicense those embedded images. Fan-themed works are unofficial and imply no affiliation or endorsement.
+**Rights:** all 100 avatar frames, their artwork and embedded imagery, the frame designs and documentation are original work by the author under CC BY 4.0; website code is MIT. Per-frame links in `图片来源.csv` are design references only. Fan-themed works are unofficial and imply no affiliation or endorsement.
 
 ---
 

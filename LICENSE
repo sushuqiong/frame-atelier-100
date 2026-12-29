@@ -23,11 +23,11 @@ SOFTWARE.
 Scope: the MIT license above applies to the website source code and the local
 fitting studio.
 
-The frame designs, vector ornaments, visual design and project documentation are
-original work by the author, licensed under Creative Commons Attribution 4.0
-International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+The 100 avatar frames, their artwork and embedded imagery, the frame designs,
+vector ornaments, visual design and project documentation are original work by
+the author, licensed under Creative Commons Attribution 4.0 International
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Per-frame records for images embedded in the frames are kept in 图片来源.csv,
-图片来源.json and ASSET-NOTICE.md; this repository does not relicense those
-embedded images. Character and franchise names identify inspiration only and
-imply no official affiliation, license or endorsement.
+Per-frame links kept in 图片来源.csv and 图片来源.json are design references for
+theme and naming review only. Character and franchise names identify inspiration
+only and imply no official affiliation, license or endorsement.

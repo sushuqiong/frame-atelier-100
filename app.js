@@ -149,7 +149,7 @@ function openDetail(frame, trigger) {
   $("dialogMaterial").textContent = frame.material || "综合材质";
   $("dialogLayout").textContent = frame.layout_name || "完整方形";
   $("dialogLight").textContent = frame.light_name || "柔光";
-  $("dialogLicense").textContent = "逐款资料见「图片来源.csv」；框体设计与网站工具为作者原创（CC BY 4.0 / MIT），内嵌图不另行授权。";
+  $("dialogLicense").textContent = frame.source_license_note || "作者原创，CC BY 4.0";
   $("dialogSource").href = frame.photo_source || "图片来源.csv";
   $("downloadPng").href = asset(pngPath(frame));
   $("downloadPng").setAttribute("download", `${frame.id}_${frame.name}.png`);

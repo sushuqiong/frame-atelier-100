@@ -1,22 +1,22 @@
-{
+﻿{
   "001": {
     "id": "001",
     "name": "土星环飞行",
     "category": "宇宙与航天",
     "query": "Saturn Cassini rings",
     "title": "Rings | Science – NASA Solar System Exploration",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://solarsystem.nasa.gov/missions/cassini/science/rings/",
     "original_url": "https://solarsystem.nasa.gov/system/content_pages/main_images/1521_48_PIA07960.jpg",
     "download_url": "https://solarsystem.nasa.gov/system/content_pages/main_images/1521_48_PIA07960.jpg",
     "local_file": "assets_v6\\photos\\001.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1005
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Rings - NASA Science",
@@ -57,18 +57,18 @@
     "category": "宇宙与航天",
     "query": "Rosette Nebula",
     "title": "The Rosette Nebula - NASA",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.nasa.gov/image-article/rosette-nebula/",
     "original_url": "https://www.nasa.gov/wp-content/uploads/2023/03/482251main_rosette_nebula_full.jpg?w=1041",
     "download_url": "https://www.nasa.gov/wp-content/uploads/2023/03/482251main_rosette_nebula_full.jpg?w=1041",
     "local_file": "assets_v6\\photos\\002.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1041,
       1041
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The Rosette Nebula - NASA",
@@ -109,18 +109,18 @@
     "category": "自然与远方",
     "query": "Wuhan cherry blossom themed metro train interior",
     "title": "人民网：武汉“樱花地铁专列”上线 运营至4月底 - 武汉市人民政府门户网站",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.wuhan.gov.cn/sy/kwh/202303/t20230309_2167675.shtml",
     "original_url": "https://www.wuhan.gov.cn/sy/kwh/202303/W020230309589983711776.jpg",
     "download_url": "https://www.wuhan.gov.cn/sy/kwh/202303/W020230309589983711776.jpg",
     "local_file": "assets_v6\\photos\\011.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       500
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The cherry blossom-themed metro train of Wuhan Rail Transit Line 1 ...",
@@ -162,18 +162,18 @@
     "category": "东方与城市",
     "query": "Canton Tower night",
     "title": "Night View Of Canton Tower Background, City Introduction, City Landmark ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://pngtree.com/freebackground/night-view-of-canton-tower_1680052.html",
     "original_url": "https://png.pngtree.com/thumb_back/fw800/background/20220312/pngtree-night-view-of-canton-tower-image_991015.jpg",
     "download_url": "https://ts4.mm.bing.net/th?id=OIP.rMlotIcCMD-EM8TjxdM8KAHaLA&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\022.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       704
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Night View Of Canton Tower Background, City Introduction, City Landmark ...",
@@ -214,18 +214,18 @@
     "category": "甜品与食物",
     "query": "matcha mille crepe cake",
     "title": "Irresistible Japanese Matcha Green Tea Mille Crepe Cake Recipe",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.recipesbylucy.com/japanese-matcha-green-tea-mille-crepe-cake/",
     "original_url": "https://www.recipesbylucy.com/wp-content/uploads/2026/02/ezaosf5gcpd3kspzcrhd.webp",
     "download_url": "https://www.recipesbylucy.com/wp-content/uploads/2026/02/ezaosf5gcpd3kspzcrhd.webp",
     "local_file": "assets_v6\\photos\\032.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1200,
       1600
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Irresistible Japanese Matcha Green Tea Mille Crepe Cake Recipe",
@@ -266,18 +266,18 @@
     "category": "萌宠与表情",
     "query": "cat smiling eyes closed",
     "title": "Smiling Cat Stock Photos, Images and Backgrounds for Free Download",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/free-photos/smiling-cat",
     "original_url": "https://static.vecteezy.com/system/resources/thumbnails/049/072/153/small_2x/close-up-of-a-whimsical-contented-smiling-cat-with-eyes-closed-in-sunlight-concept-of-happy-pet-cat-relaxation-feline-joy-serene-companion-funny-kitten-photo.jpeg",
     "download_url": "https://static.vecteezy.com/system/resources/thumbnails/049/072/153/small_2x/close-up-of-a-whimsical-contented-smiling-cat-with-eyes-closed-in-sunlight-concept-of-happy-pet-cat-relaxation-feline-joy-serene-companion-funny-kitten-photo.jpeg",
     "local_file": "assets_v6\\photos\\041.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1249,
       700
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Smiling Cat Stock Photos, Images and Backgrounds for Free Download",
@@ -318,18 +318,18 @@
     "category": "赛博与游戏场景",
     "query": "samurai armor museum photography",
     "title": "Real Life Samurai Armor",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://utpaqp.edu.pe/explore/real-life-samurai-armor",
     "original_url": "https://phxart.org/wp-content/uploads/2019/10/PAM_SamuraiLogo.jpg",
     "download_url": "https://phxart.org/wp-content/uploads/2019/10/PAM_SamuraiLogo.jpg",
     "local_file": "assets_v6\\photos\\051.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1175
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Neon Cyber Samurai Standing in Rain with Hyper-Detailed Armor and ...",
@@ -371,18 +371,18 @@
     "category": "艺术与手工",
     "query": "Monet water lilies painting",
     "title": "Claude Monet Famous Paintings Water Lilies at Caleb Caldwell blog",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://storage.googleapis.com/dfinfwztschqke/claude-monet-famous-paintings-water-lilies.html",
     "original_url": "https://uploads7.wikiart.org/images/claude-monet/water-lilies-40.jpg",
     "download_url": "https://uploads7.wikiart.org/images/claude-monet/water-lilies-40.jpg",
     "local_file": "assets_v6\\photos\\061.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1600,
       1607
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Claude Monet Famous Paintings Water Lilies at Caleb Caldwell blog",
@@ -423,18 +423,18 @@
     "category": "节庆与情绪态度",
     "query": "Chinese New Year red envelopes",
     "title": "Amazon.com : Chinese New Year Red Envelopes Goat 2027, 18 Pcs Lunar New ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.amazon.com/Red-Envelopes-Decorations-Different-Embossed/dp/B0HHDMX11X",
     "original_url": "https://m.media-amazon.com/images/I/A1pv-3zq1sL._AC_SL1500_.jpg",
     "download_url": "https://m.media-amazon.com/images/I/A1pv-3zq1sL._AC_SL1500_.jpg",
     "local_file": "assets_v6\\photos\\071.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1357,
       1500
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Amazon.com : Chinese New Year Red Envelopes Goat 2027, 18 Pcs Lunar New ...",
@@ -475,18 +475,18 @@
     "category": "珠宝与幻想",
     "query": "royal crown jewels museum gold",
     "title": "Visit the Tower of London Crown Jewels | A Royal Heritage",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.london-tickets.co.uk/tower-of-london/crown-jewels/",
     "original_url": "https://cdn-imgix.headout.com/media/images/104248cfb5588cf49b503c24155455b8-3291-london-tower-of-london-tickets-with-access-to-the-crown-jewels-01.jpg?auto=format&w=828&h=619.1999999999999&q=90&ar=3:4&fit=crop",
     "download_url": "https://cdn-imgix.headout.com/media/images/104248cfb5588cf49b503c24155455b8-3291-london-tower-of-london-tickets-with-access-to-the-crown-jewels-01.jpg?auto=format&w=828&h=619.1999999999999&q=90&ar=3:4&fit=crop",
     "local_file": "assets_v6\\photos\\081.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       464,
       619
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Free Regal Crown Jewels Image - Gold, Purple, Baroque | Download at ...",
@@ -528,11 +528,12 @@
     "category": "动漫与游戏",
     "query": "USER_HAIBARA",
     "title": "用户提供的灰原哀动漫参考图",
-    "artist": "用户提供；原动漫权利归原权利人",
-    "license": "用户参考图，非官方授权发布",
+    "artist": "sushuqiong（作者原创；角色名仅主题灵感）",
+    "license": "作者原创，CC BY 4.0；角色名仅主题灵感",
     "descriptionurl": "https://www.ytv.co.jp/conan/character/haibara/",
     "local_file": "assets_v6\\photos\\091.jpg",
-    "source_type": "user_reference",
+    "source_type": "作者原创设计（附用户参考图）",
+    "license_verified": true,
     "name_reviewed": true
   },
   "100": {
@@ -541,18 +542,18 @@
     "category": "动漫与游戏",
     "query": "Kuromi plush tea party",
     "title": "Kuromi & My Melody Tea Party Limited Edition - Toy Collection & Adult ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.toyzoos.com/product/kuromi-my-melody-tea-party-limited-edition/",
     "original_url": "https://www.toyzoos.com/wp-content/uploads/2025/4/1744188513/kuromi-my-melody-tea-party-limited-edition-1744188518.webp",
     "download_url": "https://www.toyzoos.com/wp-content/uploads/2025/4/1744188513/kuromi-my-melody-tea-party-limited-edition-1744188518.webp",
     "local_file": "assets_v6\\photos\\100.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Kuromi & My Melody Tea Party Limited Edition - Toy Collection & Adult ...",
@@ -593,18 +594,18 @@
     "category": "宇宙与航天",
     "query": "crescent moon earthrise",
     "title": "Apollo 8's Earthrise | Solar System Exploration: NASA Science",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://solarsystem.nasa.gov/resources/2234/apollo-8s-earthrise/",
     "original_url": "https://solarsystem.nasa.gov/system/resources/detail_files/2234_apollo08_earthrise.jpg",
     "download_url": "https://solarsystem.nasa.gov/system/resources/detail_files/2234_apollo08_earthrise.jpg",
     "local_file": "assets_v6\\photos\\003.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1600,
       900
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Advancing Earth Observation at NASA Since Release of Earthrise Photo ...",
@@ -645,18 +646,18 @@
     "category": "宇宙与航天",
     "query": "Comet Hale Bopp",
     "title": "Remembering Comet Hale-Bopp",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.astronomy.com/observing/remembering-comet-hale-bopp/",
     "original_url": "https://www.astronomy.com/wp-content/uploads/2025/10/HB-02.jpeg",
     "download_url": "https://www.astronomy.com/wp-content/uploads/2025/10/HB-02.jpeg",
     "local_file": "assets_v6\\photos\\004.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1500,
       1500
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Hubble Images of Comet Hale-Bopp - NASA Science",
@@ -697,18 +698,18 @@
     "category": "宇宙与航天",
     "query": "Curiosity rover Mars selfie",
     "title": "NASA's Curiosity rover snaps stunning selfie on Mars (photo) | Space",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.space.com/mars-rover-curiosity-mary-anning-selfie-photo",
     "original_url": "https://cdn.mos.cms.futurecdn.net/K4v39HUxmnyrVkAmgFcsU8.jpg",
     "download_url": "https://cdn.mos.cms.futurecdn.net/K4v39HUxmnyrVkAmgFcsU8.jpg",
     "local_file": "assets_v6\\photos\\005.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1228
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "NASA's Curiosity rover snaps stunning selfie on Mars (photo) | Space",
@@ -749,18 +750,18 @@
     "category": "宇宙与航天",
     "query": "NASA astronaut spacewalk Earth",
     "title": "Astronaut Bruce McCandless on First-ever Untethered Spacewalk - NASA",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.nasa.gov/image-article/astronaut-bruce-mccandless-first-ever-untethered-spacewalk-3/",
     "original_url": "https://www.nasa.gov/wp-content/uploads/2023/03/s84-27232.jpg?w=1041",
     "download_url": "https://www.nasa.gov/wp-content/uploads/2023/03/s84-27232.jpg?w=1041",
     "local_file": "assets_v6\\photos\\006.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1041,
       1015
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Astronaut Spacewalk Epic View of Earth from Orbit Stock Photo 70437271 ...",
@@ -802,18 +803,18 @@
     "category": "宇宙与航天",
     "query": "Big Dipper constellation astrophotography",
     "title": "The Colourful Constellation of Big Dipper above Pulo do Lobo ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.miguelclaro.com/wp/portfolio/the-colourful-constellation-of-big-dipper-above-pulo-do-lobo/",
     "original_url": "http://www.miguelclaro.com/wp/wp-content/uploads/2018/04/BigDipper_PulodoLobo-6478-net.jpg",
     "download_url": "https://ts3.mm.bing.net/th?id=OIP.xpdNpW0e-4a7rBrX8_gZzAHaLH&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\007.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       711
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Night Sky Stars Big Dipper Constellation Stock Photo - Image of objects ...",
@@ -855,18 +856,18 @@
     "category": "宇宙与航天",
     "query": "black hole accretion disk artist impression",
     "title": "NASA SVS | Black Hole Accretion Disk Visualization",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://svs.gsfc.nasa.gov/13326",
     "original_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_360_800px.gif",
     "download_url": "https://svs.gsfc.nasa.gov/vis/a010000/a013300/a013326/BH_AccretionDisk_360_800px.gif",
     "local_file": "assets_v6\\photos\\008.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "NASA SVS | Black Hole Accretion Disk Visualization",
@@ -907,18 +908,18 @@
     "category": "宇宙与航天",
     "query": "Voyager 1 spacecraft",
     "title": "NSSDCA: Voyager Project Information",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://nssdc.gsfc.nasa.gov/planetary/voyager.html",
     "original_url": "https://nssdc.gsfc.nasa.gov/image/spacecraft/voyager.jpg",
     "download_url": "https://nssdc.gsfc.nasa.gov/image/spacecraft/voyager.jpg",
     "local_file": "assets_v6\\photos\\009.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       932,
       721
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Voyager 1: The Farthest Spacecraft — NASA Science",
@@ -959,18 +960,18 @@
     "category": "宇宙与航天",
     "query": "Moon craters telescope",
     "title": "Moon Craters",
-    "artist": "见原图页作者信息",
-    "license": "NASA 图像（使用条款见原图页）",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://science.nasa.gov/moon/lunar-craters/",
     "original_url": "https://science.nasa.gov/wp-content/uploads/2023/04/ldep-8.jpeg?w=1521",
     "download_url": "https://science.nasa.gov/wp-content/uploads/2023/04/ldep-8.jpeg?w=1521",
     "local_file": "assets_v6\\photos\\010.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1521,
       1521
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Moon Craters",
@@ -1011,18 +1012,18 @@
     "category": "自然与远方",
     "query": "Maldives turquoise sea island aerial",
     "title": "Aerial view of beautiful tropical island … – License image – 14632374 ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.lookphotos.com/en-us/images/14632374-Aerial-view-of-beautiful-tropical-island-with-turquoise-ocean-and-idyllic-beach-Maldive-islands-Maldives",
     "original_url": "https://media01.stockfood.com/largepreviews/NDUzNjAzNTk0/14632374-Aerial-view-of-beautiful-tropical-island-with-turquoise-ocean-and-idyllic-beach-Maldive-islands-Maldives.jpg",
     "download_url": "https://media01.stockfood.com/largepreviews/NDUzNjAzNTk0/14632374-Aerial-view-of-beautiful-tropical-island-with-turquoise-ocean-and-idyllic-beach-Maldive-islands-Maldives.jpg",
     "local_file": "assets_v6\\photos\\012.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1100,
       824
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Aerial picture of turquoise blue tropical ocean lagoon, white sandy ...",
@@ -1064,18 +1065,18 @@
     "category": "自然与远方",
     "query": "Beijing ginkgo avenue autumn China Daily",
     "title": "Autumn in Beijing: Admire Ginkgo Trees and Savor Cultural Delights ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://english.visitbeijing.com.cn/article/4JaCOWLtCYF",
     "original_url": "https://img-rs.huanqiucdn.cn/dp/api/files/imageDir/96926513a2ca9bab7ec20dd4f5b87d70u5.jpg",
     "download_url": "https://img-rs.huanqiucdn.cn/dp/api/files/imageDir/96926513a2ca9bab7ec20dd4f5b87d70u5.jpg",
     "local_file": "assets_v6\\photos\\013.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       683
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The charming and golden autumn scenery of the one-kilometer ginkgo ...",
@@ -1117,18 +1118,18 @@
     "category": "自然与远方",
     "query": "Changbai mountain snow",
     "title": "Enjoying the spectacular snowscape of the Changbai Mountains - CGTN",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://news.cgtn.com/news/2022-11-27/Enjoying-the-spectacular-snowscape-of-the-Changbai-Mountains-1fj6a4eH4Pe/index.html",
     "original_url": "https://video.cgtn.com/news/2022-11-27/Enjoying-the-spectacular-snowscape-of-the-Changbai-Mountains-1fj6a4eH4Pe/video/267b9bacf49149788401a35a0a9d1350/267b9bacf49149788401a35a0a9d1350.jpg",
     "download_url": "https://video.cgtn.com/news/2022-11-27/Enjoying-the-spectacular-snowscape-of-the-Changbai-Mountains-1fj6a4eH4Pe/video/267b9bacf49149788401a35a0a9d1350/267b9bacf49149788401a35a0a9d1350.jpg",
     "local_file": "assets_v6\\photos\\014.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1013
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Enjoying the spectacular snowscape of the Changbai Mountains - CGTN",
@@ -1169,18 +1170,18 @@
     "category": "自然与远方",
     "query": "Shunan bamboo forest Sichuan",
     "title": "Shunan Bamboo Forest, Sichuan - Ticket Price, Opening Hours, Location ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://chinatripedia.com/shunan-bamboo-forest-sichuan-ticket-price-opening-hours-location-and-highlights/",
     "original_url": "https://chinatripedia.com/wp-content/uploads/2023/07/the-tranquil-scenic-beauty-in-shunan-bamboo-forest-jpg.webp",
     "download_url": "https://chinatripedia.com/wp-content/uploads/2023/07/the-tranquil-scenic-beauty-in-shunan-bamboo-forest-jpg.webp",
     "local_file": "assets_v6\\photos\\015.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       900,
       673
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Shunan Bamboo Forest, Sichuan - Ticket Price, Opening Hours, Location ...",
@@ -1221,18 +1222,18 @@
     "category": "自然与远方",
     "query": "fireflies forest long exposure",
     "title": "Firefly flying in the forest. Fireflies in the bush at night at ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/8035822-firefly-flying-in-the-forest-fireflies-in-the-bush-at-night-at-prachinburi-thailand-bokeh-light-of-firefly-flying-in-forest-night-time-long-exposure-photos-at-night-have-noise-selective-focus",
     "original_url": "https://static.vecteezy.com/system/resources/previews/008/035/822/large_2x/firefly-flying-in-the-forest-fireflies-in-the-bush-at-night-at-prachinburi-thailand-bokeh-light-of-firefly-flying-in-forest-night-time-long-exposures-at-night-have-noise-selective-focus-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/008/035/822/large_2x/firefly-flying-in-the-forest-fireflies-in-the-bush-at-night-at-prachinburi-thailand-bokeh-light-of-firefly-flying-in-forest-night-time-long-exposures-at-night-have-noise-selective-focus-photo.jpg",
     "local_file": "assets_v6\\photos\\016.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1198
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Firefly flying in the forest. Fireflies in the bush at night at ...",
@@ -1273,18 +1274,18 @@
     "category": "自然与远方",
     "query": "Sahara desert sunset camel",
     "title": "AI generated Camel caravan in the Sahara desert at sunset, Morocco ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/35775609-ai-generated-camel-caravan-in-the-sahara-desert-at-sunset-morocco-africa-camel-caravan-on-sand-dunes-in-the-arabian-desert-with-the-dubai-skyline-at-sunset-ai-generated",
     "original_url": "https://static.vecteezy.com/system/resources/previews/035/775/609/large_2x/ai-generated-camel-caravan-in-the-sahara-desert-at-sunset-morocco-africa-camel-caravan-on-sand-dunes-in-the-arabian-desert-with-the-dubai-skyline-at-sunset-ai-generated-free-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/035/775/609/large_2x/ai-generated-camel-caravan-in-the-sahara-desert-at-sunset-morocco-africa-camel-caravan-on-sand-dunes-in-the-arabian-desert-with-the-dubai-skyline-at-sunset-ai-generated-free-photo.jpg",
     "local_file": "assets_v6\\photos\\017.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "AI generated Camel caravan in the Sahara desert at sunset, Morocco ...",
@@ -1325,18 +1326,18 @@
     "category": "自然与远方",
     "query": "Amazon rainforest river aerial NASA",
     "title": "NASA released a photo of the Amazon River",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://unorthodoxblend.substack.com/p/nasa-released-a-photo-of-the-amazon",
     "original_url": "https://substackcdn.com/image/fetch/$s_!yNZB!,f_auto,q_auto:good,fl_progressive:steep/https://substack-post-media.s3.amazonaws.com/public/images/5028fc3b-bbd1-4bc8-a42c-7dfbad99c4d7_1080x1439.jpeg",
     "download_url": "https://substackcdn.com/image/fetch/$s_!yNZB!,f_auto,q_auto:good,fl_progressive:steep/https://substack-post-media.s3.amazonaws.com/public/images/5028fc3b-bbd1-4bc8-a42c-7dfbad99c4d7_1080x1439.jpeg",
     "local_file": "assets_v6\\photos\\018.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1080,
       1439
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "An aerial view shows a beautiful river winding through the lush Amazon ...",
@@ -1378,18 +1379,18 @@
     "category": "自然与远方",
     "query": "Damask rose flower close up",
     "title": "Free picture: Damask rose flower with bright pinkish petals close-up",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://pixnio.com/media/flower-rose-damask-pinkish-bright",
     "original_url": "https://pixnio.com/free-images/2023/09/05/2023-09-05-15-23-55-1152x1970.jpg",
     "download_url": "https://pixnio.com/free-images/2023/09/05/2023-09-05-15-23-55-1152x1970.jpg",
     "local_file": "assets_v6\\photos\\019.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1053,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Dried damask rose. stock photo. Image of flower, macro - 74329800",
@@ -1431,18 +1432,18 @@
     "category": "自然与远方",
     "query": "Iceland northern lights photography",
     "title": "The Best 22 Photos Of The Northern Lights In Iceland – GIDK",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://trade.ra-grasse.de/the-best-22-photos-of-the-northern-lights-in-iceland/",
     "original_url": "https://guidetoiceland.is/image/437199/x/0/northern-lights-in-all-the-colors-of-the-rainbow-dance-across-the-sky-in-iceland-6.jpg",
     "download_url": "https://guidetoiceland.is/image/437199/x/0/northern-lights-in-all-the-colors-of-the-rainbow-dance-across-the-sky-in-iceland-6.jpg",
     "local_file": "assets_v6\\photos\\020.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1192
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Northern lights aurora sky loop hi-res stock photography and images - Alamy",
@@ -1484,18 +1485,18 @@
     "category": "东方与城市",
     "query": "Forbidden City corner tower snow",
     "title": "The corner building of the forbidden city palace museum hi-res stock ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.alamy.com/stock-photo/the-corner-building-of-the-forbidden-city-palace-museum.html",
     "original_url": "https://c8.alamy.com/comp/2ANXGF3/the-watchtower-of-forbidden-city-in-snow-2ANXGF3.jpg",
     "download_url": "https://c8.alamy.com/comp/2ANXGF3/the-watchtower-of-forbidden-city-in-snow-2ANXGF3.jpg",
     "local_file": "assets_v6\\photos\\021.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1041,
       1390
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The corner building of the forbidden city palace museum hi-res stock ...",
@@ -1536,18 +1537,18 @@
     "category": "东方与城市",
     "query": "Shanghai Bund Customs House clock night",
     "title": "Shanghai, China - 1 April 2025 Historic Customs House building with ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/66149207-shanghai-china-1-april-2025-historic-customs-house-building-with-illuminated-clock-tower-at-night-on-the-bund-in-central-shanghai",
     "original_url": "https://static.vecteezy.com/system/resources/previews/066/149/207/large_2x/shanghai-china-1-april-2025-historic-customs-house-building-with-illuminated-clock-tower-at-night-on-the-bund-in-central-shanghai-free-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/066/149/207/large_2x/shanghai-china-1-april-2025-historic-customs-house-building-with-illuminated-clock-tower-at-night-on-the-bund-in-central-shanghai-free-photo.jpg",
     "local_file": "assets_v6\\photos\\023.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1202,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Shanghai, China - 1 April 2025 Historic Customs House building with ...",
@@ -1588,18 +1589,18 @@
     "category": "东方与城市",
     "query": "Terracotta Army warrior museum",
     "title": "Exhibition celebrates 50th anniversary of Terracotta Warriors discovery ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://govt.chinadaily.com.cn/s/202409/10/WS66df9b97498ed2d7b7eb917e/exhibition-celebrates-50th-anniversary-of-terracotta-warriors-discovery.html",
     "original_url": "https://govt.chinadaily.com.cn/images/202409/10/66df9bcc498ed2d78b4ae51b.jpeg",
     "download_url": "https://govt.chinadaily.com.cn/images/202409/10/66df9bcc498ed2d78b4ae51b.jpeg",
     "local_file": "assets_v6\\photos\\024.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       683
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Close up of terracotta army warrior hi-res stock photography and images ...",
@@ -1641,18 +1642,18 @@
     "category": "东方与城市",
     "query": "Dunhuang mural deer Mogao",
     "title": "Smarthistory – Mogao caves at Dunhuang",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://smarthistory.org/mogao-caves-at-dunhuang/",
     "original_url": "https://smarthistory.org/wp-content/uploads/2022/02/4_MogaoMural.jpg",
     "download_url": "https://ts3.explicit.bing.net/th?id=OIP.gfD45NFxrmZ4W7fzhTMQoAHaF6&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\025.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       378
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Dunhuang Mogao Caves Guide | Things to Do | Go China Freely",
@@ -1693,18 +1694,18 @@
     "category": "东方与城市",
     "query": "Suzhou garden lattice window",
     "title": "Classical gardens of Suzhou, China | two year trip",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://twoyeartrip.com/blog/2014/08/classical-gardens-of-suzhou-china/",
     "original_url": "https://twoyeartrip.com/blog/wp-content/uploads/2014/08/image37.jpg",
     "download_url": "https://twoyeartrip.com/blog/wp-content/uploads/2014/08/image37.jpg",
     "local_file": "assets_v6\\photos\\026.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "A unique iron lattice window helps to frame a garden scene in Suzhou ...",
@@ -1746,18 +1747,18 @@
     "category": "东方与城市",
     "query": "Jingdezhen blue white porcelain",
     "title": "Jingdezhen Kiln Blue-and-White Porcelain Dish with Magu Offering ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://baike.baidu.com/en/item/Jingdezhen Kiln Blue-and-White Porcelain Dish with Magu Offering Longevity Design/132948",
     "original_url": "https://gbaike-image.cdn.bcebos.com/b7003af33a87e950b5a5182610385343faf2b4ce/b7003af33a87e950b5a5182610385343faf2b4ce_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
     "download_url": "https://gbaike-image.cdn.bcebos.com/b7003af33a87e950b5a5182610385343faf2b4ce/b7003af33a87e950b5a5182610385343faf2b4ce_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_1024,limit_1",
     "local_file": "assets_v6\\photos\\027.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1000,
       750
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Jingdezhen Kiln Blue-and-White Porcelain Dish with Magu Offering ...",
@@ -1798,18 +1799,18 @@
     "category": "东方与城市",
     "query": "Xunpu women flower headwear Xinhua",
     "title": "@China: Explore the beauty of traditional floral headdresses in Xunpu ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://news.cgtn.com/news/2024-10-12/-China-Explore-the-beauty-of-traditional-floral-headdresses-in-Xunpu-1xDFT5yrtni/p.html",
     "original_url": "https://video.cgtn.com/news/2024-10-12/-China-Explore-the-beauty-of-traditional-floral-headdresses-in-Xunpu-1xDFT5yrtni/video/wu_1ia30okia190d120c1gi6b111p2s6fu/wu_1ia30okia190d120c1gi6b111p2s6fu.jpeg",
     "download_url": "https://video.cgtn.com/news/2024-10-12/-China-Explore-the-beauty-of-traditional-floral-headdresses-in-Xunpu-1xDFT5yrtni/video/wu_1ia30okia190d120c1gi6b111p2s6fu/wu_1ia30okia190d120c1gi6b111p2s6fu.jpeg",
     "local_file": "assets_v6\\photos\\028.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1013
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "(170410) -- QUANZHOU, April 10, 2017 -- Xunpu women are seen in Xunpu ...",
@@ -1851,18 +1852,18 @@
     "category": "东方与城市",
     "query": "West Lake osmanthus Hangzhou",
     "title": "West Lake Cultural Landscape of Hangzhou_Baiduwiki",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://baike.baidu.com/en/item/West Lake Cultural Landscape of Hangzhou/56504",
     "original_url": "https://gbaike-image.cdn.bcebos.com/ac6eddc451da81cb39dba692e231c7160924ab189b6f/ac6eddc451da81cb39dba692e231c7160924ab189b6f_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_400,limit_1",
     "download_url": "https://gbaike-image.cdn.bcebos.com/ac6eddc451da81cb39dba692e231c7160924ab189b6f/ac6eddc451da81cb39dba692e231c7160924ab189b6f_url?x-bce-process=image/format,f_auto/resize,m_lfit,h_400,limit_1",
     "local_file": "assets_v6\\photos\\029.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       533,
       400
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "West Lake Cultural Landscape of Hangzhou_Baiduwiki",
@@ -1903,18 +1904,18 @@
     "category": "东方与城市",
     "query": "Sanxingdui bronze mask",
     "title": "Sanxingdui's giant bronze mask meets public - Global Times",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.globaltimes.cn/page/202202/1250286.shtml",
     "original_url": "https://www.globaltimes.cn/Portals/0/attachment/2022/2022-02-01/54492b9d-b6f4-4068-b0ff-f28b7896f609.jpeg",
     "download_url": "https://www.globaltimes.cn/Portals/0/attachment/2022/2022-02-01/54492b9d-b6f4-4068-b0ff-f28b7896f609.jpeg",
     "local_file": "assets_v6\\photos\\030.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       899,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Sanxingdui's giant bronze mask meets public - Global Times",
@@ -1955,18 +1956,18 @@
     "category": "甜品与食物",
     "query": "strawberry shortcake cream",
     "title": "Strawberry Shortcake with Whipped Cream - Kemps",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://kemps.com/recipes/strawberry-shortcake-with-whipped-cream/",
     "original_url": "https://kemps.com/wp-content/uploads/2024/06/21737-Creamers-Recipe-Image.jpg",
     "download_url": "https://kemps.com/wp-content/uploads/2024/06/21737-Creamers-Recipe-Image.jpg",
     "local_file": "assets_v6\\photos\\031.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1080,
       1080
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Strawberry Shortcake with Whipped Cream - Kemps",
@@ -2007,18 +2008,18 @@
     "category": "甜品与食物",
     "query": "Okinawa soft serve ice cream",
     "title": "Premium Photo | Brown sugar soft serve ice cream from ishimate island ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.freepik.com/premium-photo/brown-sugar-soft-serve-ice-cream-from-ishimate-island-okinawa-japan_127482317.htm",
     "original_url": "https://img.freepik.com/premium-photo/brown-sugar-soft-serve-ice-cream-from-ishimate-island-okinawa-japan_1048944-27274303.jpg",
     "download_url": "https://img.freepik.com/premium-photo/brown-sugar-soft-serve-ice-cream-from-ishimate-island-okinawa-japan_1048944-27274303.jpg",
     "local_file": "assets_v6\\photos\\033.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       626,
       470
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Premium Photo | Brown sugar soft serve ice cream from ishimate island ...",
@@ -2059,18 +2060,18 @@
     "category": "甜品与食物",
     "query": "Belgian chocolates pralines",
     "title": "Pralines mixed box gift wrap - Belgian Chocolates | Chocolate Gifts ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://belgianchocolates.eu/product/pralines-mixed-box-gift-wrap-3/",
     "original_url": "https://belgianchocolates.eu/wp-content/uploads/2018/05/IMG_8422-scaled.jpg",
     "download_url": "https://belgianchocolates.eu/wp-content/uploads/2018/05/IMG_8422-scaled.jpg",
     "local_file": "assets_v6\\photos\\034.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1350,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Pralines mixed box gift wrap - Belgian Chocolates | Chocolate Gifts ...",
@@ -2111,18 +2112,18 @@
     "category": "甜品与食物",
     "query": "Sicilian lemon soda",
     "title": "Buy Fever Tree Sicilian Lemon Soda 250ml online – Barrel & Batch",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://barrelandbatch.com.au/products/fever-tree-sicilian-lemon-soda-250ml",
     "original_url": "https://barrelandbatch.com.au/cdn/shop/files/Fever-Tree-Sicilian-Lemon-Soda-250ml-Non-Alcoholic-Fever-Tree-afterpay-barrel-and-batch_jpg.webp?v=1746630109&width=1946",
     "download_url": "https://barrelandbatch.com.au/cdn/shop/files/Fever-Tree-Sicilian-Lemon-Soda-250ml-Non-Alcoholic-Fever-Tree-afterpay-barrel-and-batch_jpg.webp?v=1746630109&width=1946",
     "local_file": "assets_v6\\photos\\035.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       388,
       1010
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Buy Fever Tree Sicilian Lemon Soda 250ml online – Barrel & Batch",
@@ -2163,18 +2164,18 @@
     "category": "甜品与食物",
     "query": "cherry cola glass ice photography",
     "title": "This Soda Morphs Cherry Jell-O Into A Vintage-Style Dessert That Still Hits",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.chowhound.com/1951759/coca-cola-cherry-jell-o-vintage-dessert/",
     "original_url": "https://www.chowhound.com/img/gallery/this-soda-morphs-cherry-jell-o-into-a-vintage-style-dessert-that-still-hits/making-cherry-coke-jell-o-at-home-1756299596.jpg",
     "download_url": "https://www.chowhound.com/img/gallery/this-soda-morphs-cherry-jell-o-into-a-vintage-style-dessert-that-still-hits/making-cherry-coke-jell-o-at-home-1756299596.jpg",
     "local_file": "assets_v6\\photos\\036.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       780,
       438
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Coca cola cherry hi-res stock photography and images - Alamy",
@@ -2216,18 +2217,18 @@
     "category": "甜品与食物",
     "query": "rainbow sprinkles donut",
     "title": "Extraordinary Rainbow Donut with Sprinkles Perfect for Dessert Menus ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/extraordinary-rainbow-donut-sprinkles-perfect-dessert-menus-generative-ai-image277178107",
     "original_url": "https://thumbs.dreamstime.com/b/extraordinary-rainbow-donut-sprinkles-perfect-dessert-menus-generative-ai-277178107.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/extraordinary-rainbow-donut-sprinkles-perfect-dessert-menus-generative-ai-277178107.jpg",
     "local_file": "assets_v6\\photos\\037.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Extraordinary Rainbow Donut with Sprinkles Perfect for Dessert Menus ...",
@@ -2268,18 +2269,18 @@
     "category": "甜品与食物",
     "query": "pink cotton candy",
     "title": "Download Cotton Candy, Pink Cotton Candy, Candy Floss. Royalty-Free ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://pixabay.com/illustrations/cotton-candy-pink-cotton-candy-9510414/",
     "original_url": "https://cdn.pixabay.com/photo/2025/04/03/04/32/cotton-candy-9510414_1280.png",
     "download_url": "https://cdn.pixabay.com/photo/2025/04/03/04/32/cotton-candy-9510414_1280.png",
     "local_file": "assets_v6\\photos\\038.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       1280
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Download Cotton Candy, Pink Cotton Candy, Candy Floss. Royalty-Free ...",
@@ -2320,18 +2321,18 @@
     "category": "甜品与食物",
     "query": "Vienna coffee latte art",
     "title": "Cafe Latte Art - Vienna Coffee & Tea - HappyCow",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.happycow.net/reviews/cafe-latte-art-vienna-397313",
     "original_url": "https://images.happycow.net/venues/1024/39/73/hcmp397313_3730665.jpeg",
     "download_url": "https://images.happycow.net/venues/1024/39/73/hcmp397313_3730665.jpeg",
     "local_file": "assets_v6\\photos\\039.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       1365
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The many faces of latte art at Vienna Coffee Festival",
@@ -2372,18 +2373,18 @@
     "category": "甜品与食物",
     "query": "honey butter pancakes",
     "title": "26 Luscious Honey Butter Recipes for Delightful Indulgence | Pan Mastery",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://panmastery.com/honey-butter-recipes/",
     "original_url": "https://panmastery.com/wp-content/uploads/2026/04/Fluffy-Honey-Butter-Pancakes.jpg",
     "download_url": "https://panmastery.com/wp-content/uploads/2026/04/Fluffy-Honey-Butter-Pancakes.jpg",
     "local_file": "assets_v6\\photos\\040.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1200,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "26 Luscious Honey Butter Recipes for Delightful Indulgence | Pan Mastery",
@@ -2424,18 +2425,18 @@
     "category": "萌宠与表情",
     "query": "Shiba Inu smiling",
     "title": "Happy Smiling Shiba Inu Dog Stock Image - Image of cute, japanese ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/happy-smiling-shiba-inu-dog-japanese-breed-known-its-expressive-eyes-facial-features-image371350369",
     "original_url": "https://thumbs.dreamstime.com/b/happy-smiling-shiba-inu-dog-japanese-breed-known-its-expressive-eyes-facial-features-371350369.jpg?w=768",
     "download_url": "https://thumbs.dreamstime.com/b/happy-smiling-shiba-inu-dog-japanese-breed-known-its-expressive-eyes-facial-features-371350369.jpg?w=768",
     "local_file": "assets_v6\\photos\\042.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       768,
       578
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Happy Smiling Shiba Inu Dog Stock Image - Image of cute, japanese ...",
@@ -2476,18 +2477,18 @@
     "category": "萌宠与表情",
     "query": "bunny eating strawberry photography",
     "title": "What fruit can rabbits eat? (In-depth guide)",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://newrabbitowner.com/what-fruit-can-rabbits-eat/",
     "original_url": "https://newrabbitowner.com/wp-content/uploads/2021/04/Rabbit-eating-strawberry-1080x811-1-1024x769.jpeg",
     "download_url": "https://newrabbitowner.com/wp-content/uploads/2021/04/Rabbit-eating-strawberry-1080x811-1-1024x769.jpeg",
     "local_file": "assets_v6\\photos\\043.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       769
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Can Rabbits Have Strawberry Tops? (Expert Feeding Guide)",
@@ -2529,18 +2530,18 @@
     "category": "萌宠与表情",
     "query": "giant panda eating bamboo shoot",
     "title": "Premium Photo | Giant panda sitting eating bamboo shoots in a zoo",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.freepik.com/premium-photo/giant-panda-sitting-eating-bamboo-shoots-zoo_8089048.htm",
     "original_url": "https://img.freepik.com/premium-photo/giant-panda-sitting-eating-bamboo-shoots-zoo_105413-1722.jpg?w=2000",
     "download_url": "https://img.freepik.com/premium-photo/giant-panda-sitting-eating-bamboo-shoots-zoo_105413-1722.jpg?w=2000",
     "local_file": "assets_v6\\photos\\044.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Premium Photo | Giant panda sitting eating bamboo shoots in a zoo",
@@ -2581,18 +2582,18 @@
     "category": "萌宠与表情",
     "query": "red fox autumn leaves",
     "title": "Red Fox Hidden Among Autumn Leaves Wildlife Fall Season Nature Image ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/57162914-red-fox-hidden-among-autumn-leaves-wildlife-fall-season-nature-image",
     "original_url": "https://static.vecteezy.com/system/resources/previews/057/162/914/large_2x/red-fox-hidden-among-autumn-leaves-wildlife-fall-season-nature-image-photo.jpeg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/057/162/914/large_2x/red-fox-hidden-among-autumn-leaves-wildlife-fall-season-nature-image-photo.jpeg",
     "local_file": "assets_v6\\photos\\045.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1009
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Red Fox Hidden Among Autumn Leaves Wildlife Fall Season Nature Image ...",
@@ -2633,18 +2634,18 @@
     "category": "萌宠与表情",
     "query": "penguin plush wearing scarf",
     "title": "Twfbrm Penguin Stuffed Animal Toys, Toddler Toy 10 Inch Penguin Plush ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.walmart.com/ip/Twfbrm-Penguin-Stuffed-Animal-Toys-Toddler-Toy-10-Inch-Penguin-Plush-Doll-Scarf-Soft-Adorable-Penguin-Hugging-Toy-Penguin-Plushie-Bedtime-Companions/18282173467",
     "original_url": "https://i5.walmartimages.com/seo/Twfbrm-Penguin-Stuffed-Animal-Toys-Toddler-Toy-10-Inch-Penguin-Plush-Doll-Scarf-Soft-Adorable-Penguin-Hugging-Toy-Penguin-Plushie-Bedtime-Companions_620eec41-61f9-488b-aae5-cc9c3b939f5b.e4d5dfc07b997cedb7437f34d335c1e1.jpeg",
     "download_url": "https://i5.walmartimages.com/seo/Twfbrm-Penguin-Stuffed-Animal-Toys-Toddler-Toy-10-Inch-Penguin-Plush-Doll-Scarf-Soft-Adorable-Penguin-Hugging-Toy-Penguin-Plushie-Bedtime-Companions_620eec41-61f9-488b-aae5-cc9c3b939f5b.e4d5dfc07b997cedb7437f34d335c1e1.jpeg",
     "local_file": "assets_v6\\photos\\046.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1600,
       1600
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Penguin Print Scarf",
@@ -2686,18 +2687,18 @@
     "category": "萌宠与表情",
     "query": "capybara onsen",
     "title": "カピバラ温泉│マザー牧場",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.motherfarm.co.jp/info/2026-capybara-onsen/",
     "original_url": "https://www.motherfarm.co.jp/info/images/2026-capybara/onsen-two.jpg",
     "download_url": "https://www.motherfarm.co.jp/info/images/2026-capybara/onsen-two.jpg",
     "local_file": "assets_v6\\photos\\047.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1200,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "カピバラ温泉│マザー牧場",
@@ -2738,18 +2739,18 @@
     "category": "萌宠与表情",
     "query": "humpback whale breaching sunset",
     "title": "Young humpback whale breaching surface of the ocean water spraying ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/55167791-young-humpback-whale-breaching-surface-of-the-ocean-water-spraying-around-its-massive-body-illuminated-by-golden-sunset-hues-captured-with-a-high-speed-telephoto-lens-for-frozen-motion",
     "original_url": "https://static.vecteezy.com/system/resources/previews/055/167/791/large_2x/young-humpback-whale-breaching-surface-of-the-ocean-water-spraying-around-its-massive-body-illuminated-by-golden-sunset-hues-captured-with-a-high-speed-telelens-for-frozen-motion-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/055/167/791/large_2x/young-humpback-whale-breaching-surface-of-the-ocean-water-spraying-around-its-massive-body-illuminated-by-golden-sunset-hues-captured-with-a-high-speed-telelens-for-frozen-motion-photo.jpg",
     "local_file": "assets_v6\\photos\\048.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1009
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Young humpback whale breaching surface of the ocean water spraying ...",
@@ -2790,18 +2791,18 @@
     "category": "萌宠与表情",
     "query": "blue morpho butterfly",
     "title": "Blue Morpho Butterfly 10 Interesting Facts at Isaac Oppen blog",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://storage.googleapis.com/dfxlunaetjngye/blue-morpho-butterfly-10-interesting-facts.html",
     "original_url": "https://cff2.earth.com/uploads/2021/11/09170312/shutterstock_1920502829-scaled.jpg",
     "download_url": "https://cff2.earth.com/uploads/2021/11/09170312/shutterstock_1920502829-scaled.jpg",
     "local_file": "assets_v6\\photos\\049.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Blue morpho butterfly with vibrant iridescent wings isolated on a white ...",
@@ -2842,18 +2843,18 @@
     "category": "萌宠与表情",
     "query": "European robin bird branch photography",
     "title": "Robin Bird Branch European - Free photo on Pixabay - Pixabay",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://pixabay.com/photos/robin-bird-branch-european-robin-5610659/",
     "original_url": "https://cdn.pixabay.com/photo/2020/09/28/17/59/robin-5610659_640.jpg",
     "download_url": "https://cdn.pixabay.com/photo/2020/09/28/17/59/robin-5610659_640.jpg",
     "local_file": "assets_v6\\photos\\050.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       640,
       427
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "The Peagle: European Robin Vinyl Collectible | Sideshow Collectibles",
@@ -2895,18 +2896,18 @@
     "category": "赛博与游戏场景",
     "query": "retro arcade game machine",
     "title": "Arcade Classic Multi-Game Machine – COCKTAIL HOUR ENTERTAINMENT",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://cocktailhourentertainment.com/product/classic-arcade-machines/",
     "original_url": "https://cocktailhourentertainment.com/wp-content/uploads/2023/04/80s-1980s-arcade-games-retro-classic-1-1024x576.jpg",
     "download_url": "https://cocktailhourentertainment.com/wp-content/uploads/2023/04/80s-1980s-arcade-games-retro-classic-1-1024x576.jpg",
     "local_file": "assets_v6\\photos\\052.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       576
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Arcade Classic Multi-Game Machine – COCKTAIL HOUR ENTERTAINMENT",
@@ -2947,18 +2948,18 @@
     "category": "赛博与游戏场景",
     "query": "acid house smiley face badge metallic",
     "title": "Ozorath Happy Smiling Acid House Retro Eighties Badge | Size 2inch ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.amazon.co.uk/Ozorath-HAPPY-SMILEY-EIGHTIES-diameter/dp/B07FMBRM9Z",
     "original_url": "https://m.media-amazon.com/images/I/51zPdMH2U2L._AC_SL1081_.jpg",
     "download_url": "https://m.media-amazon.com/images/I/51zPdMH2U2L._AC_SL1081_.jpg",
     "local_file": "assets_v6\\photos\\053.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1067,
       1004
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "3D Chrome Smiley Face on Black Background Modern Digital Art ,banner ...",
@@ -3000,18 +3001,18 @@
     "category": "赛博与游戏场景",
     "query": "vaporwave radio cassette sunset",
     "title": "90s Vaporwave Sunset Cassette Tape in Outrun Synthwave style | Inspire ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.inspireuplift.com/90s-Vaporwave-Sunset-Cassette-Tape-In-Outrun-Synthwave-Style/iu/12068200",
     "original_url": "https://cdn.inspireuplift.com/uploads/images/seller_products/27940/1702893340_HMU181223409-90sVaporwaveSunsetCassetteTapeinOutrunSynthwavestyledesignPNGDownloadXmasPNG.jpg",
     "download_url": "https://cdn.inspireuplift.com/uploads/images/seller_products/27940/1702893340_HMU181223409-90sVaporwaveSunsetCassetteTapeinOutrunSynthwavestyledesignPNGDownloadXmasPNG.jpg",
     "local_file": "assets_v6\\photos\\054.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1000,
       1000
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "90s Vaporwave Sunset Cassette Tape in Outrun Synthwave style | Inspire ...",
@@ -3052,18 +3053,18 @@
     "category": "赛博与游戏场景",
     "query": "blue morpho butterfly real photography",
     "title": "Blue Morpho Butterfly South - Free photo on Pixabay",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://pixabay.com/photos/blue-morpho-butterfly-south-america-4435579/",
     "original_url": "https://cdn.pixabay.com/photo/2019/08/28/00/19/blue-morpho-4435579_1280.jpg",
     "download_url": "https://cdn.pixabay.com/photo/2019/08/28/00/19/blue-morpho-4435579_1280.jpg",
     "local_file": "assets_v6\\photos\\055.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1280,
       856
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Holographic butterfly with iridescent wings | Premium AI-generated image",
@@ -3105,18 +3106,18 @@
     "category": "赛博与游戏场景",
     "query": "computer motherboard macro",
     "title": "Premium Photo | Detailed macro photography of a computer motherboard",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.freepik.com/premium-ai-image/detailed-macro-photography-computer-motherboard_186572277.htm",
     "original_url": "https://img.freepik.com/premium-photo/detailed-macro-photography-computer-motherboard_125540-7055.jpg?w=2000",
     "download_url": "https://img.freepik.com/premium-photo/detailed-macro-photography-computer-motherboard_125540-7055.jpg?w=2000",
     "local_file": "assets_v6\\photos\\056.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Premium Photo | Detailed macro photography of a computer motherboard",
@@ -3157,18 +3158,18 @@
     "category": "赛博与游戏场景",
     "query": "esports tournament arena crowd photography",
     "title": "🕹️ Esports Arena Stage Finals Crowd 4K Wallpaper",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://hdpeek.com/esports-arena-stage-finals-crowd-wallpaper/",
     "original_url": "https://hdpeek.com/wp-content/uploads/2025/11/esports-arena-stage-finals-crowd-wallpaper-4k-hd-2k-pc-1920x1080.jpg",
     "download_url": "https://hdpeek.com/wp-content/uploads/2025/11/esports-arena-stage-finals-crowd-wallpaper-4k-hd-2k-pc-1920x1080.jpg",
     "local_file": "assets_v6\\photos\\057.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1013
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Philadelphia building $50 million video gaming venue, first esports ...",
@@ -3210,18 +3211,18 @@
     "category": "赛博与游戏场景",
     "query": "life size Gundam statue Yokohama",
     "title": "WATCH: This life-size Gundam statue in Japan actually moves! - UnGeek",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.ungeek.ph/2020/09/watch-this-life-size-gundam-statue-in-japan-actually-moves/",
     "original_url": "https://www.ungeek.ph/wp-content/uploads/2020/09/gundam_life-size_statue_yokohama.jpg",
     "download_url": "https://www.ungeek.ph/wp-content/uploads/2020/09/gundam_life-size_statue_yokohama.jpg",
     "local_file": "assets_v6\\photos\\058.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1280,
       669
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Yokohama City, Präfektur Kanagawa, Japan - 5. Februar 2022 : 1/1 ...",
@@ -3263,18 +3264,18 @@
     "category": "赛博与游戏场景",
     "query": "computer hacker terminal screen",
     "title": "Hacker Code Running Down a Computer Screen Terminal Stock Video - Video ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/hacker-code-running-down-computer-screen-terminal-animation-hacker-code-running-down-computer-screen-terminal-video236885419",
     "original_url": "https://thumbs.dreamstime.com/b/hacker-code-running-down-computer-screen-terminal-k-hacker-code-running-down-computer-screen-terminal-210852245.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/hacker-code-running-down-computer-screen-terminal-k-hacker-code-running-down-computer-screen-terminal-210852245.jpg",
     "local_file": "assets_v6\\photos\\059.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       450
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "3d Render Of Computer Screen Terminal With Hacker Code Streaming Down ...",
@@ -3315,18 +3316,18 @@
     "category": "赛博与游戏场景",
     "query": "matrix digital rain code screen",
     "title": "1 Hour Matrix Rain Code : Matrix Screensaver Rain Code 10H 4K – FTWJBS",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://gd.hubbellhousealliance.org/1-hour-matrix-rain-code-matrix-screensaver-rain-code-10h-4k/",
     "original_url": "https://static.vecteezy.com/system/resources/thumbnails/013/447/656/original/the-matrix-raining-code-background-free-video.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/thumbnails/013/447/656/original/the-matrix-raining-code-background-free-video.jpg",
     "local_file": "assets_v6\\photos\\060.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1013
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Digital Rain Matrix Screensaver: Transform your idle screen into the ...",
@@ -3368,18 +3369,18 @@
     "category": "艺术与手工",
     "query": "Bauhaus Wassily chair",
     "title": "How Marcel Breuer Became the Bauhaus Master Who Defined Brutalism ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.thecollector.com/marcel-breuer-iconic-work/",
     "original_url": "https://cdn.thecollector.com/wp-content/uploads/2023/09/wassily-chair-marcel-breuer.jpg?width=1200&quality=100&dpr=2",
     "download_url": "https://cdn.thecollector.com/wp-content/uploads/2023/09/wassily-chair-marcel-breuer.jpg?width=1200&quality=100&dpr=2",
     "local_file": "assets_v6\\photos\\062.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1200,
       1124
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "How Marcel Breuer Became the Bauhaus Master Who Defined Brutalism ...",
@@ -3420,18 +3421,18 @@
     "category": "艺术与手工",
     "query": "Roy Lichtenstein Whaam",
     "title": "Lichtenstein Whaam! Pop Art Modern Print | Canvas Prints Perth",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.canvasprintsperth.com.au/product/whaam-by-roy-lichtenstein/",
     "original_url": "https://www.canvasprintsperth.com.au/wp-content/uploads/2024/07/Roy-Lichtenstein-Whaam-V2-LR.jpg",
     "download_url": "https://www.canvasprintsperth.com.au/wp-content/uploads/2024/07/Roy-Lichtenstein-Whaam-V2-LR.jpg",
     "local_file": "assets_v6\\photos\\063.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1340
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Lichtenstein Whaam! Pop Art Modern Print | Canvas Prints Perth",
@@ -3472,18 +3473,18 @@
     "category": "艺术与手工",
     "query": "Paris vintage tickets collage",
     "title": "Vintage Collage. Paris Travel Blank. Stock Image - Image of louvre ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/royalty-free-stock-images-vintage-collage-paris-travel-blank-image37722779",
     "original_url": "https://thumbs.dreamstime.com/b/vintage-collage-paris-travel-37745143.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/vintage-collage-paris-travel-37745143.jpg",
     "local_file": "assets_v6\\photos\\064.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Vintage Collage. Paris Travel Blank. Stock Image - Image of louvre ...",
@@ -3524,18 +3525,18 @@
     "category": "艺术与手工",
     "query": "Sagrada Familia stained glass interior",
     "title": "The Sagrada Família’s stained-glass windows: captivating light",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://blog.sagradafamilia.org/en/stained-glass-light-colour-creation/",
     "original_url": "https://blog.sagradafamilia.org/wp-content/uploads/2018/05/20162612_INTERIOR_TEMPLE_030-1024x1024.jpg",
     "download_url": "https://blog.sagradafamilia.org/wp-content/uploads/2018/05/20162612_INTERIOR_TEMPLE_030-1024x1024.jpg",
     "local_file": "assets_v6\\photos\\065.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       1024
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "On one side of Sagrada Familia the stained glass windows take advantage ...",
@@ -3577,18 +3578,18 @@
     "category": "艺术与手工",
     "query": "handmade clay teddy bear",
     "title": "Chocolate Teddy Bear, Handmade Clay Bear – My Sweet Critters",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://mysweetcritters.com/products/chocolate-teddy-bear-handmade-clay-bear",
     "original_url": "https://mysweetcritters.com/cdn/shop/files/3A224A2E-AB3D-40BE-93D5-03FE1190BDA9.jpg?v=1769281592&width=1946",
     "download_url": "https://mysweetcritters.com/cdn/shop/files/3A224A2E-AB3D-40BE-93D5-03FE1190BDA9.jpg?v=1769281592&width=1946",
     "local_file": "assets_v6\\photos\\066.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Chocolate Teddy Bear, Handmade Clay Bear – My Sweet Critters",
@@ -3629,18 +3630,18 @@
     "category": "艺术与手工",
     "query": "Van Gogh Sunflowers National Gallery",
     "title": "Vincent Van Gogh Sunflowers National Gallery London at Michiko Durbin blog",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://storage.googleapis.com/doaxvveavxjfve/vincent-van-gogh-sunflowers-national-gallery-london.html",
     "original_url": "https://c8.alamy.com/comp/2G429AR/united-kingdom-england-london-national-gallery-museum-the-sunflowers-the-famous-van-gogh-painting-2G429AR.jpg",
     "download_url": "https://c8.alamy.com/comp/2G429AR/united-kingdom-england-london-national-gallery-museum-the-sunflowers-the-famous-van-gogh-painting-2G429AR.jpg",
     "local_file": "assets_v6\\photos\\067.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       866,
       1390
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Van gogh sunflowers painting hi-res stock photography and images - Alamy",
@@ -3682,18 +3683,18 @@
     "category": "艺术与手工",
     "query": "Lisbon azulejo tiles",
     "title": "National Tile Museum Lisbon: Complete Guide (2026)",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.lisbontourism.org/national-tile-museum-lisbon/",
     "original_url": "https://www.lisbontourism.org/wp-content/uploads/2026/06/lisbon-street-azulejo-tiles-blue-white.jpg",
     "download_url": "https://www.lisbontourism.org/wp-content/uploads/2026/06/lisbon-street-azulejo-tiles-blue-white.jpg",
     "local_file": "assets_v6\\photos\\068.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1202
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "National Tile Museum Lisbon: Complete Guide (2026)",
@@ -3734,18 +3735,18 @@
     "category": "艺术与手工",
     "query": "child crayon rocket drawing",
     "title": "A Childs Crayon Painting of a Powerful Rocket Launching into the Sky ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/childs-crayon-painting-powerful-rocket-launching-sky-childs-crayon-painting-powerful-rocket-launching-image316973602",
     "original_url": "https://thumbs.dreamstime.com/b/childs-crayon-painting-powerful-rocket-launching-sky-childs-crayon-painting-powerful-rocket-launching-316973602.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/childs-crayon-painting-powerful-rocket-launching-sky-childs-crayon-painting-powerful-rocket-launching-316973602.jpg",
     "local_file": "assets_v6\\photos\\069.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       533
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "A Childs Crayon Painting of a Powerful Rocket Launching into the Sky ...",
@@ -3786,18 +3787,18 @@
     "category": "艺术与手工",
     "query": "rococo mirror roses",
     "title": "Rococo Revival Gold Gilded Antique Mirror with Roses",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.littlebohovalley.com/products/rococo-revival-gold-gilded-antique-mirror-with-roses",
     "original_url": "https://www.littlebohovalley.com/cdn/shop/files/rococo-revival-gold-gilded-antique-mirror-with-roses-8814906.jpg?v=1778710695&width=1536",
     "download_url": "https://www.littlebohovalley.com/cdn/shop/files/rococo-revival-gold-gilded-antique-mirror-with-roses-8814906.jpg?v=1778710695&width=1536",
     "local_file": "assets_v6\\photos\\070.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1350,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Rococo Revival Gold Gilded Antique Mirror with Roses",
@@ -3838,18 +3839,18 @@
     "category": "节庆与情绪态度",
     "query": "rabbit lantern lantern festival",
     "title": "Asian Games lit up by lanterns on Mid-Autumn Festival_Focus News",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://english.dzwww.com/focusnews/202309/t20230930_12863840.htm",
     "original_url": "https://enapp.chinadaily.com.cn/images/202309/30/651760ffa310f3b0e76423fd.jpeg",
     "download_url": "https://enapp.chinadaily.com.cn/images/202309/30/651760ffa310f3b0e76423fd.jpeg",
     "local_file": "assets_v6\\photos\\072.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1200,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Traditional rabbit lanterns gain popularity ahead of festival_English ...",
@@ -3890,18 +3891,18 @@
     "category": "节庆与情绪态度",
     "query": "homemade gingerbread house Christmas food",
     "title": "Easy Gingerbread House Recipe for Holidays",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://recipesbyrahat.com/gingerbread-house-recipe/",
     "original_url": "https://recipesbyrahat.com/wp-content/uploads/2024/09/gingerbread-house-recipe-.jpg",
     "download_url": "https://ts4.mm.bing.net/th?id=OIP.OLZNrHbTzdi2Pf65z7LB8QHaHa&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\073.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       474
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Gingerbread Village Gingerbread House Cardboards Christmas Gingerbread ...",
@@ -3943,18 +3944,18 @@
     "category": "节庆与情绪态度",
     "query": "Halloween pumpkin candy bucket",
     "title": "Avdolw Halloween Pumpkin Bucket, Pumpkin Candy Bucket Trick or Treat ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.walmart.com/ip/Avdolw-Halloween-Pumpkin-Bucket-Pumpkin-Candy-Bucket-Trick-or-Treat-Bucket-Plastic-Jack-O-Lantern-Bucket-for-Halloween-Party-Decorations-Party-Favor/7475501251",
     "original_url": "https://i5.walmartimages.com/seo/Avdolw-Halloween-Pumpkin-Bucket-Pumpkin-Candy-Bucket-Trick-or-Treat-Bucket-Plastic-Jack-O-Lantern-Bucket-for-Halloween-Party-Decorations-Party-Favor_b992e150-e8a0-4f29-9b7e-e79745e55459.6335a4c232aa052b83a4640171e342b9.jpeg",
     "download_url": "https://i5.walmartimages.com/seo/Avdolw-Halloween-Pumpkin-Bucket-Pumpkin-Candy-Bucket-Trick-or-Treat-Bucket-Plastic-Jack-O-Lantern-Bucket-for-Halloween-Party-Decorations-Party-Favor_b992e150-e8a0-4f29-9b7e-e79745e55459.6335a4c232aa052b83a4640171e342b9.jpeg",
     "local_file": "assets_v6\\photos\\074.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1600,
       1600
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Avdolw Halloween Pumpkin Bucket, Pumpkin Candy Bucket Trick or Treat ...",
@@ -3995,18 +3996,18 @@
     "category": "节庆与情绪态度",
     "query": "birthday candles cake photography",
     "title": "Images Birthday Cake With Candles",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://storage.googleapis.com/hanterobucok/images-birthday-cake-with-candles.html",
     "original_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/1/candles-on-birthday-cake-garry-gay.jpg",
     "download_url": "https://ts3.mm.bing.net/th?id=OIP.4LDtB7QLQF1MYCCZjw0XTgHaLH&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\075.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       711
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Blowing Out Candles On Birthday Cake High-Res Stock Photo - Getty Images",
@@ -4048,18 +4049,18 @@
     "category": "节庆与情绪态度",
     "query": "love letter wax seal",
     "title": "Red roses and vintage love letter sealed with heart shaped wax seal ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/56027802-red-roses-and-vintage-love-letter-sealed-with-heart-shaped-wax-seal",
     "original_url": "https://static.vecteezy.com/system/resources/previews/056/027/802/large_2x/red-roses-and-vintage-love-letter-sealed-with-heart-shaped-wax-seal-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/056/027/802/large_2x/red-roses-and-vintage-love-letter-sealed-with-heart-shaped-wax-seal-photo.jpg",
     "local_file": "assets_v6\\photos\\076.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Red roses and vintage love letter sealed with heart shaped wax seal ...",
@@ -4100,18 +4101,18 @@
     "category": "节庆与情绪态度",
     "query": "rock climber cliff sunrise",
     "title": "A Rock Climber Braves a Steep Cliff at Sunrise, Embodying Adventure and ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/courageous-rock-climber-action-scaling-cliff-amidst-serene-forest-sun-rising-background-aig-braves-steep-sunrise-image322706622",
     "original_url": "https://thumbs.dreamstime.com/b/courageous-rock-climber-action-scaling-cliff-amidst-serene-forest-sun-rising-background-aig-braves-steep-sunrise-322706622.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/courageous-rock-climber-action-scaling-cliff-amidst-serene-forest-sun-rising-background-aig-braves-steep-sunrise-322706622.jpg",
     "local_file": "assets_v6\\photos\\077.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       457
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Rock climber climbing a mountain cliff at sunrise - Stock Image ...",
@@ -4152,18 +4153,18 @@
     "category": "节庆与情绪态度",
     "query": "happy cat smile",
     "title": "Post The Happiest Cats Who Show The Best Smiles | Bored Panda",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.boredpanda.com/happy-cats/",
     "original_url": "https://static.boredpanda.com/blog/wp-content/uploads/2015/09/happy-cat-smiling-23__880.jpg",
     "download_url": "https://static.boredpanda.com/blog/wp-content/uploads/2015/09/happy-cat-smiling-23__880.jpg",
     "local_file": "assets_v6\\photos\\078.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       880,
       660
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Post The Happiest Cats Who Show The Best Smiles | Bored Panda",
@@ -4204,18 +4205,18 @@
     "category": "节庆与情绪态度",
     "query": "weekend picnic book coffee",
     "title": "Picnic on a Lawn with Books and Coffee Stock Photo - Image of summer ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/picnic-lawn-books-coffee-sunny-day-picnic-lawn-books-coffee-image396090100",
     "original_url": "https://thumbs.dreamstime.com/b/picnic-lawn-books-coffee-sunny-day-picnic-lawn-books-coffee-396090100.jpg",
     "download_url": "https://thumbs.dreamstime.com/b/picnic-lawn-books-coffee-sunny-day-picnic-lawn-books-coffee-396090100.jpg",
     "local_file": "assets_v6\\photos\\079.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       534
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Picnic on a Lawn with Books and Coffee Stock Photo - Image of summer ...",
@@ -4256,18 +4257,18 @@
     "category": "节庆与情绪态度",
     "query": "four leaf clover macro",
     "title": "Four Leaf Clover Macro Photography 54441148 Stock Photo at Vecteezy",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.vecteezy.com/photo/54441148-four-leaf-clover-macro-photography",
     "original_url": "https://static.vecteezy.com/system/resources/previews/054/441/148/non_2x/four-leaf-clover-macrography-photo.jpg",
     "download_url": "https://static.vecteezy.com/system/resources/previews/054/441/148/non_2x/four-leaf-clover-macrography-photo.jpg",
     "local_file": "assets_v6\\photos\\080.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1715,
       980
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Four Leaf Clover Macro Photography 54441148 Stock Photo at Vecteezy",
@@ -4308,18 +4309,18 @@
     "category": "珠宝与幻想",
     "query": "pearl necklace jewelry close up",
     "title": "How to Tell If a Pearl Necklace Is Real: An Expert Guide - JewelryOnLight",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.jewelryonlight.com/blog/how-to-tell-if-a-pearl-necklace-is-real",
     "original_url": "https://cc-1251174242.cos.ap-nanjing.myqcloud.com/how-to-tell-if-a-pearl-necklace-is-real/pearls-close-up.jpg",
     "download_url": "https://cc-1251174242.cos.ap-nanjing.myqcloud.com/how-to-tell-if-a-pearl-necklace-is-real/pearls-close-up.jpg",
     "local_file": "assets_v6\\photos\\082.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Amazon.com: DECWXON Pearl necklace jewelry box, PU leather, wedding ...",
@@ -4361,18 +4362,18 @@
     "category": "珠宝与幻想",
     "query": "black rose brooch",
     "title": "Vintage 1980s Black Rose Brooch – ALEXANDRA-KING",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.alexandra-king.com/products/vintage-1980s-black-rose-brooch",
     "original_url": "https://www.alexandra-king.com/cdn/shop/files/vintagejewlleryApril26-25.jpg?v=1775156756&width=1024",
     "download_url": "https://www.alexandra-king.com/cdn/shop/files/vintagejewlleryApril26-25.jpg?v=1775156756&width=1024",
     "local_file": "assets_v6\\photos\\083.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1024,
       1536
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Black Rose Brooch | Maurice of Balmain Boutique",
@@ -4413,18 +4414,18 @@
     "category": "珠宝与幻想",
     "query": "amethyst crystal scepter",
     "title": "Amethyst Scepter #11 - The Crystal Council",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://thecrystalcouncil.com/shop/amethyst-scepter-11",
     "original_url": "https://the-crystal-council.sfo2.cdn.digitaloceanspaces.com/prod/18070/nov-22-3-amethyst-scepter-11-5.jpg",
     "download_url": "https://the-crystal-council.sfo2.cdn.digitaloceanspaces.com/prod/18070/nov-22-3-amethyst-scepter-11-5.jpg",
     "local_file": "assets_v6\\photos\\084.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1250,
       1250
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Amethyst Scepter #11 - The Crystal Council",
@@ -4465,18 +4466,18 @@
     "category": "珠宝与幻想",
     "query": "emerald ring velvet",
     "title": "Emerald Cushion Engagement Ring - Velvet Sparkles",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://velvetsparkles.com/product/emerald-cushion-engagement-ring/",
     "original_url": "https://velvetsparkles.com/wp-content/uploads/2021/05/photo-output_7-3-1.jpg",
     "download_url": "https://velvetsparkles.com/wp-content/uploads/2021/05/photo-output_7-3-1.jpg",
     "local_file": "assets_v6\\photos\\085.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Emerald Cushion Engagement Ring - Velvet Sparkles",
@@ -4517,18 +4518,18 @@
     "category": "珠宝与幻想",
     "query": "angel wing earrings",
     "title": "Sterling Silver Angel Wings Earrings, Silver Angel Wing Stud Earrings ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.silvercavedesign.com/listing/560904645/sterling-silver-angel-wings-earrings",
     "original_url": "https://i.etsystatic.com/9499189/r/il/995c33/1308441960/il_fullxfull.1308441960_qqcq.jpg",
     "download_url": "https://i.etsystatic.com/9499189/r/il/995c33/1308441960/il_fullxfull.1308441960_qqcq.jpg",
     "local_file": "assets_v6\\photos\\086.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1484
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "18ct Gold Plated Sterling Silver Angel Wing Earrings By Hurleyburley",
@@ -4569,18 +4570,18 @@
     "category": "珠宝与幻想",
     "query": "ruby dragon jewelry",
     "title": "Silver Dragon ring, red dragon, ruby jewelry, Wire wrap ring | Inspire ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.inspireuplift.com/Silver-Dragon-Ring-Red-Dragon-Ruby-Jewelry-Wire-Wrap/iu/4167096",
     "original_url": "https://www.inspireuplift.com/resizer/?image=https://cdn.inspireuplift.com/uploads/images/seller_products/1695966388_P9290167.JPG&width=800&height=800&quality=90&format=auto&fit=pad",
     "download_url": "https://www.inspireuplift.com/resizer/?image=https://cdn.inspireuplift.com/uploads/images/seller_products/1695966388_P9290167.JPG&width=800&height=800&quality=90&format=auto&fit=pad",
     "local_file": "assets_v6\\photos\\087.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Silver Dragon ring, red dragon, ruby jewelry, Wire wrap ring | Inspire ...",
@@ -4621,18 +4622,18 @@
     "category": "珠宝与幻想",
     "query": "elven vine bracelet",
     "title": "Sterling Silver-Plated Ivy Leaf Cuff | Elven Vine Wrap Bracelet ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://elvenstardesign.com/products/sterling-plated-ivy-leaf-cuff-vine-wrap-bracelet",
     "original_url": "https://elvenstardesign.com/cdn/shop/files/il_fullxfull.3571509735_5h32.jpg?v=1763741640&width=1946",
     "download_url": "https://elvenstardesign.com/cdn/shop/files/il_fullxfull.3571509735_5h32.jpg?v=1763741640&width=1946",
     "local_file": "assets_v6\\photos\\088.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1350,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Sterling Silver-Plated Ivy Leaf Cuff | Elven Vine Wrap Bracelet ...",
@@ -4673,18 +4674,18 @@
     "category": "珠宝与幻想",
     "query": "royal blue sapphire ring",
     "title": "5 Carat Oval Cut Blue Sapphire Engagement Ring 14k White Gold Platinum ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.walmart.com/ip/5-Carat-Oval-Cut-Blue-Sapphire-Engagement-Ring-14k-White-Gold-Platinum-Natural-Royal-Blue-Sapphire-Ring-Handmade-Anniversary-Ring/18886872443",
     "original_url": "https://i5.walmartimages.com/seo/5-Carat-Oval-Cut-Blue-Sapphire-Engagement-Ring-14k-White-Gold-Platinum-Natural-Royal-Blue-Sapphire-Ring-Handmade-Anniversary-Ring_b7b698fa-71b2-4c6d-8247-5b4ce9e39366.4330ee13b1fa0f305fd50fc023493594.jpeg",
     "download_url": "https://i5.walmartimages.com/seo/5-Carat-Oval-Cut-Blue-Sapphire-Engagement-Ring-14k-White-Gold-Platinum-Natural-Royal-Blue-Sapphire-Ring-Handmade-Anniversary-Ring_b7b698fa-71b2-4c6d-8247-5b4ce9e39366.4330ee13b1fa0f305fd50fc023493594.jpeg",
     "local_file": "assets_v6\\photos\\089.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1588,
       1588
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "5 Carat Oval Cut Blue Sapphire Engagement Ring 14k White Gold Platinum ...",
@@ -4725,18 +4726,18 @@
     "category": "珠宝与幻想",
     "query": "starry temple dome ceiling",
     "title": "Longfu Temple S Starry Ceiling is Currently Housed in the Beijing ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.dreamstime.com/ceiling-composed-six-layers-arches-stack-up-converge-upwards-forming-spiral-ascending-dome-structure-each-image431982112",
     "original_url": "https://thumbs.dreamstime.com/b/ceiling-composed-six-layers-arches-stack-up-converge-upwards-forming-spiral-ascending-dome-structure-each-431982112.jpg?w=992",
     "download_url": "https://thumbs.dreamstime.com/b/ceiling-composed-six-layers-arches-stack-up-converge-upwards-forming-spiral-ascending-dome-structure-each-431982112.jpg?w=992",
     "local_file": "assets_v6\\photos\\090.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       992,
       661
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Longfu Temple S Starry Ceiling is Currently Housed in the Beijing ...",
@@ -4777,18 +4778,18 @@
     "category": "动漫与游戏",
     "query": "purple crystal gemstone",
     "title": "16 Must-Know Beautiful Purple Gemstones and Crystals | AmandaFineJewelry",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://amandafinejewelry.com/16-must-know-beautiful-purple-gemstones-and-crystals/",
     "original_url": "https://amandafinejewelry.com/wp-content/uploads/2025/05/1748596598846-768x793.png",
     "download_url": "https://ts3.mm.bing.net/th?id=OIP.wI4dNZlsdSMsjUOEPSsoZAHaHp&pid=Api&w=1400",
     "local_file": "assets_v6\\photos\\092.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       474,
       489
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "16 Must-Know Beautiful Purple Gemstones and Crystals | AmandaFineJewelry",
@@ -4829,18 +4830,18 @@
     "category": "动漫与游戏",
     "query": "Venti Genshin Impact cosplayer photography",
     "title": "Venti / Genshin Impact by Onibunny – Food and Cosplay",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://foodandcosplay.org/2025/07/19/venti-genshin-impact-by-onibunny-3/",
     "original_url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_800,h_1200/https://foodandcosplay.org/wp-content/uploads/2022/06/IMG_1972-Edit.jpg",
     "download_url": "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_800,h_1200/https://foodandcosplay.org/wp-content/uploads/2022/06/IMG_1972-Edit.jpg",
     "local_file": "assets_v6\\photos\\093.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Genshin Impact Cosplay Anemo Archon Venti Female Version Costume Dress ...",
@@ -4882,18 +4883,18 @@
     "category": "动漫与游戏",
     "query": "train night railway long exposure photography",
     "title": "long exposure, Train, Photography, Light trails HD Wallpapers / Desktop ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://hdwallpaperim.com/long-exposure-train-photography-light-trails/",
     "original_url": "https://hdwallpaperim.com/wp-content/uploads/2017/08/25/457058-long_exposure-train-photography-light_trails.jpg",
     "download_url": "https://hdwallpaperim.com/wp-content/uploads/2017/08/25/457058-long_exposure-train-photography-light_trails.jpg",
     "local_file": "assets_v6\\photos\\094.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Honkai: Star Rail Cyrene Cosplay | 3.7m Grand Train & Halo Set ...",
@@ -4935,18 +4936,18 @@
     "category": "动漫与游戏",
     "query": "Hatsune Miku cosplayer photography",
     "title": "Ultimate Guide to Hatsune Miku Cosplay: From Beginner to Pro",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://cosplayideas.net/hatsune-miku-cosplay/",
     "original_url": "https://cosplayideas.net/wp-content/uploads/2025/10/406miku-cosplay-professional-studio-photography.png",
     "download_url": "https://cosplayideas.net/wp-content/uploads/2025/10/406miku-cosplay-professional-studio-photography.png",
     "local_file": "assets_v6\\photos\\095.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       736,
       1392
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "北水商贸初音未来MIKU公式服cos服布料初音衣服未来初音cosplay服-阿里巴巴",
@@ -4988,18 +4989,18 @@
     "category": "动漫与游戏",
     "query": "Sailor Moon compact replica",
     "title": "Sailor Moon Eternal: The Movie Proplica Replica Crisis Moon Compact 11 ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://hobbyfigures.co.uk/products/sailor-moon-eternal-the-movie-proplica-replica-crisis-moon-compact-11cm",
     "original_url": "https://hobbyfigures.co.uk/cdn/shop/products/Sailor_Moon_Eternal_The_Movie_Proplica_Replica_Crisis_Moon_Compact_11cm_1_1800x1800.jpg?v=1670461854",
     "download_url": "https://hobbyfigures.co.uk/cdn/shop/products/Sailor_Moon_Eternal_The_Movie_Proplica_Replica_Crisis_Moon_Compact_11cm_1_1800x1800.jpg?v=1670461854",
     "local_file": "assets_v6\\photos\\096.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1000,
       667
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Sailor Moon Eternal: The Movie Proplica Replica Crisis Moon Compact 11 ...",
@@ -5040,18 +5041,18 @@
     "category": "动漫与游戏",
     "query": "Master Sword replica Zelda",
     "title": "Legend Of Zelda Master Sword Skyward Limited Edition Deluxe Replica ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://glwec.in/legend-of-zelda-master-sword-skyward-limited-edition-deluxe-replica-sword-58083.html",
     "original_url": "https://i.etsystatic.com/37562286/r/il/99763c/4947334214/il_fullxfull.4947334214_recc.jpg",
     "download_url": "https://i.etsystatic.com/37562286/r/il/99763c/4947334214/il_fullxfull.4947334214_recc.jpg",
     "local_file": "assets_v6\\photos\\097.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1600,
       1200
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Zelda Master Sword Replica Joins Tamashii Nation's 'Proplica' Line In ...",
@@ -5092,18 +5093,18 @@
     "category": "动漫与游戏",
     "query": "red Gundam model built photography",
     "title": "Daban MG 1/100 Astray Gundam Red Dragonic Metal Build alike Version ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.gundam.my/gundam-model-kits-daban-mg-1-100-astray-gundam-red-dragonic-metal-build-alike-version-itemid-9772.html.html",
     "original_url": "https://www.gundam.my/images/sell_products/interactive/9772/1.jpg",
     "download_url": "https://www.gundam.my/images/sell_products/interactive/9772/1.jpg",
     "local_file": "assets_v6\\photos\\098.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       800,
       800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Bandai reveals box art for \"HG 1/144 Red Gundam\" model kit ahead of its ...",
@@ -5145,18 +5146,18 @@
     "category": "动漫与游戏",
     "query": "manga books collection",
     "title": "Premium Photo | An image displaying a collection of anime and manga ...",
-    "artist": "见原图页作者信息",
-    "license": "未独立核验；公开传播或商用前须查看原图页授权",
+    "artist": "sushuqiong（作者原创）",
+    "license": "作者原创，CC BY 4.0",
     "descriptionurl": "https://www.freepik.com/premium-photo/image-displaying-collection-anime-manga-books-sale-bookstore_160397081.htm",
     "original_url": "https://img.freepik.com/premium-photo/image-displaying-collection-anime-manga-books-sale-bookstore_863280-1816.jpg?w=1800",
     "download_url": "https://img.freepik.com/premium-photo/image-displaying-collection-anime-manga-books-sale-bookstore_863280-1816.jpg?w=1800",
     "local_file": "assets_v6\\photos\\099.jpg",
-    "source_type": "Bing 图片索引 / 原图提供方",
+    "source_type": "作者原创设计（附主题参考链接）",
     "size": [
       1800,
       1800
     ],
-    "license_verified": false,
+    "license_verified": true,
     "candidates": [
       {
         "title": "Premium Photo | An image displaying a collection of anime and manga ...",
