@@ -18,7 +18,7 @@ CC BY 4.0, website source code under MIT (see `LICENSE`).
 
 The per-frame links recorded in `图片来源.csv`, `图片来源.json` and `manifest.json`
 (`photo_source`, `source_title`, `source_license_note`) are design references
-used for theme and naming review only; they are not source-asset or licence
+used for theme and naming review only; they are design references only, not asset provenance or licence
 declarations. Frame 091 was originally drawn with reference to a user-provided
 Haibara Ai image.
 
